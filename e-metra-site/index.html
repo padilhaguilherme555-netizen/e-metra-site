@@ -53,18 +53,7 @@
 .case-content p{color:#adbacb;font-size:13.5px;line-height:1.85;margin:0;min-height:77px}
 .case-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .case-tags span{border:1px solid #34475c;border-radius:999px;background:#ffffff07;padding:8px 11px;font-size:10px;letter-spacing:.01em;color:#c1d1e3}
-.case-auto-layout{display:grid;grid-template-columns:44px 1fr;height:calc(100% - 31px);background:#101c2d}
-.case-side-nav{background:#162944;border-right:1px solid #ffffff12;display:flex;align-items:center;flex-direction:column;padding-top:14px;gap:17px;color:#8bb3e3;font-size:14px}
-.case-side-nav b{background:#4d80c8;color:white;border-radius:6px;width:22px;height:22px;display:grid;place-items:center;font-size:12px}
-.case-auto-body{padding:18px 17px}.case-ui-top{display:flex;justify-content:space-between;gap:8px;align-items:center}
-.case-ui-top strong{font:600 15px 'Space Grotesk'}.case-ui-top span{font-size:8px;color:#829ebf}
-.case-metric-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
-.case-metric-row div{background:#1b314c;border:1px solid #335374;border-radius:7px;padding:10px 9px}
-.case-metric-row small{font-size:8px;color:#91a9c8;display:block}.case-metric-row b{font:600 12px 'Space Grotesk';display:block;margin:6px 0;color:#eaf3ff}
-.case-metric-row i{display:block;width:54%;height:3px;border-radius:6px;background:#72a8f6}
-.case-vehicle-list{margin-top:12px}.case-vehicle-list>span{display:flex;align-items:center;gap:9px;font-size:9px;padding:8px 2px;border-top:1px solid #ffffff19;color:#c7d5e5}
-.case-vehicle-list>span i{width:13px;height:13px;background:#5f8dc5;border-radius:3px}
-.case-vehicle-list>span b{font-weight:500;flex:1}.case-vehicle-list>span em{font-size:8px;color:#8db1e5;font-style:normal}
+
 .case-dunamis{background:radial-gradient(circle at 45% 20%,#45356b,#141b31 65%)}
 .case-dunamis-body{padding:11px 16px;background:#151a2c;height:calc(100% - 31px)}
 .case-dunamis-banner{background:linear-gradient(115deg,#2d2c52,#403572);padding:14px 17px;border-radius:8px;display:flex;flex-direction:column;gap:6px}
@@ -103,9 +92,38 @@
 .case-contact-link{font:600 12px 'Space Grotesk';color:#c6dcf9;white-space:nowrap;transition:color .2s}.case-contact-link:hover{color:#fff}.case-contact-link span{color:#8fbaff;margin-left:8px}
 @media(max-width:940px){.case-intro{grid-template-columns:1fr;gap:18px}.case-intro-side{max-width:650px}.case-grid{gap:17px}.case-content{padding:25px}.case-preview{height:250px;padding:35px 16px 0}.case-window,.case-meme-shell,.case-engineer-shell,.case-connected-shell{width:100%;height:203px}.case-meme-tiles>div{height:66px}.case-week-cols>div{min-height:115px}.case-content p{min-height:102px}}
 @media(max-width:700px){.work{padding:95px 0}.case-grid{grid-template-columns:1fr;gap:20px;margin-top:37px}.case-content p{min-height:0}.case-preview{height:268px;padding:37px 18px 0}.case-window,.case-meme-shell,.case-engineer-shell,.case-connected-shell{width:95%;height:217px}.case-footer{display:block}.case-contact-link{display:inline-block;margin-top:18px;white-space:normal}}
-@media(max-width:410px){.case-preview{height:242px;padding-left:13px;padding-right:13px}.case-window,.case-meme-shell,.case-engineer-shell,.case-connected-shell{width:100%;height:195px}.case-dunamis-banner{padding:10px}.case-dunamis-banner strong{font-size:13px}.case-metric-row div{padding:7px 5px}.case-metric-row b{font-size:10px}.case-auto-body{padding:12px 9px}.case-ui-top strong{font-size:12px}.case-ui-top span{font-size:7px}.case-meme-tiles>div{height:65px}.case-meme-hero b{font-size:18px}.case-week-cols>div{min-height:111px;padding:7px 5px}.case-week-cols b{font-size:11px}.case-week-cols span{font-size:8px}.case-intro .section-head{font-size:38px}}
+@media(max-width:410px){.case-preview{height:242px;padding-left:13px;padding-right:13px}.case-window,.case-meme-shell,.case-engineer-shell,.case-connected-shell{width:100%;height:195px}.case-dunamis-banner{padding:10px}.case-dunamis-banner strong{font-size:13px}.case-meme-tiles>div{height:65px}.case-meme-hero b{font-size:18px}.case-week-cols>div{min-height:111px;padding:7px 5px}.case-week-cols b{font-size:11px}.case-week-cols span{font-size:8px}.case-intro .section-head{font-size:38px}}
 @media(prefers-reduced-motion:reduce){.case-card{transition:none}.case-card:hover{transform:none}}
 
+
+/* Escritório 360 OS — vitrine estática ilustrativa */
+.case-law{background:radial-gradient(ellipse at 45% 28%,#396c60,#14222c 70%)}
+.case-law-window{background:#101e29;border-color:#7ac6b956}
+.case-law-layout{display:grid;grid-template-columns:42px 1fr;height:calc(100% - 31px);background:#101e29}
+.case-law-nav{background:#172e36;border-right:1px solid #ffffff15;display:flex;flex-direction:column;align-items:center;gap:16px;padding:10px 0}
+.case-law-nav>span{background:#3a776e;color:#e7fff8;width:24px;height:24px;border-radius:6px;display:grid;place-items:center;font-size:15px}
+.case-law-nav i{height:8px;width:16px;background:#4a7b79;border-radius:3px;opacity:.6}
+.case-law-nav i:nth-child(3){background:#a0e4d3;opacity:1}
+.case-law-main{min-width:0;padding:15px 16px}
+.case-law-head{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.case-law-head>div{min-width:0}.case-law-head small{font:7px 'JetBrains Mono';letter-spacing:.1em;color:#a3cac4;display:block}
+.case-law-head strong{display:block;margin-top:5px;font:600 14px 'Space Grotesk';color:#edfcf9}
+.case-law-head>span{font:7px 'JetBrains Mono';color:#b6e5da;border:1px solid #4f9083;border-radius:30px;padding:5px 8px;white-space:nowrap}
+.case-law-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.case-law-metrics>div{min-width:0;border:1px solid #355d60;border-radius:7px;padding:9px;background:#1e3842}
+.case-law-metrics small{font:7px 'JetBrains Mono';color:#99c1c2;display:block}
+.case-law-metrics b{font:600 12px 'Space Grotesk';display:block;margin:7px 0;color:#e8f4f1}
+.case-law-metrics i{display:block;background:#72bcb0;width:61%;height:3px;border-radius:3px}
+.case-law-bottom{display:grid;grid-template-columns:1.25fr 1fr;gap:8px;margin-top:9px}
+.case-law-tasks,.case-law-chart{min-width:0;border:1px solid #34575f;border-radius:6px;padding:8px 10px;background:#182c39}
+.case-law-tasks strong{font:600 10px 'Space Grotesk';display:block;margin-bottom:6px}
+.case-law-tasks span{font-size:8px;color:#accfcb;display:block;line-height:1.6}
+.case-law-chart small{font:7px 'JetBrains Mono';color:#9fc2c5}
+.case-law-chart>div{height:29px;display:flex;align-items:flex-end;gap:6px;margin-top:7px}
+.case-law-chart i{display:block;width:16%;height:57%;background:linear-gradient(#88d1c0,#376e77);border-radius:2px 2px 0 0}
+.case-law-chart i:nth-child(2){height:88%}.case-law-chart i:nth-child(3){height:45%}.case-law-chart i:nth-child(4){height:73%}.case-law-chart i:nth-child(5){height:100%}
+@media(max-width:940px){.case-law-main{padding:10px}.case-law-head strong{font-size:12px}.case-law-metrics>div{padding:7px}.case-law-metrics b{font-size:10px}.case-law-tasks,.case-law-chart{padding:7px}}
+@media(max-width:410px){.case-law-layout{grid-template-columns:32px 1fr}.case-law-main{padding:8px}.case-law-head strong{font-size:11px}.case-law-head>span{font-size:6px}.case-law-metrics{gap:5px;margin-top:8px}.case-law-metrics b{font-size:9px}.case-law-bottom{margin-top:6px}}
 </style><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="premium.css"><link rel="stylesheet" href="refinements.css"><link rel="stylesheet" href="v7.css"><link rel="stylesheet" href="final-reconstruction.css"></head><body><a href="#servicos" class="skip">Ir para o conteúdo</a><div class="grain"></div><div class="cursor-glow" id="glow"></div><canvas id="brandCanvas" class="brand-canvas" aria-hidden="true"></canvas><div class="ambient-orb" id="ambientOrb" aria-hidden="true"></div><header id="header"><a class="brand" href="#inicio" aria-label="E-METRA - início"><img src="assets/em-symbol.png" alt=""><span>E-METRA</span></a><div class="header-social" aria-label="Redes sociais"><a class="social-link" href="#contato" data-social="instagram" aria-label="Instagram da E-METRA" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="social-fill"/></svg><span>Instagram</span></a><a class="social-link" href="#contato" data-social="whatsapp" aria-label="WhatsApp da E-METRA" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.65a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.3-4.45A8.5 8.5 0 1 1 20.5 11.65Z"/><path d="M8.3 8.2c-.7 1.1.5 3.6 2.7 5.6 2.2 2 4.2 2.3 4.7 1.6l.9-1.4-2.5-1.2-.9 1-2.6-2.5.8-1-1.3-2.4z"/></svg><span>WhatsApp</span></a></div><button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" id="menuBtn">☰</button><nav id="nav"><a href="#servicos">Serviços</a><a href="#solucoes">Soluções</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#processo">Processo</a><a href="#contato" class="nav-cta">Iniciar projeto ↗</a></nav></header>
 <main><section class="hero" id="inicio"><div class="hero-grid"></div><span class="hero-side">ENGINEERING THE FUTURE / 2026</span><span class="hero-side right">INNOVATION THROUGH TECHNOLOGY</span><div class="wrap hero-frame"><div class="hero-shell"><div class="hero-copy hero-center" id="heroCenter"><span class="eyebrow">Tecnologia em movimento</span><div class="hero-icon hero-icon-fallback"><img src="assets/em-symbol.png" alt="Símbolo E-METRA"></div><h1>Sua empresa merece tecnologia que <em style="font-style:normal;color:#80acec">trabalha por você.</em></h1><p>Criamos sites que valorizam sua marca, sistemas que organizam a operação e automações que economizam trabalho. Tudo com desenvolvimento sob medida e atenção ao resultado.</p><div class="hero-cta-row"><a class="btn" href="#conceito">Explore a E-METRA <span>↗</span></a><a class="btn btn-outline" href="#contato">Solicitar proposta <span>↗</span></a></div><div class="hero-points"><span>Sistemas sob medida</span><span>Sites profissionais</span><span>Automações e IA</span></div></div><aside class="hero-showcase" aria-label="Identidade E-METRA em movimento"><div class="hero-mark-space" aria-hidden="true"></div><div class="hero-showcase-footer"><div class="showcase-rule"></div><span>TECNOLOGIA / DESIGN / ENGENHARIA</span><strong>Tecnologia com propósito. Resultados com direção.</strong><p>Explore uma experiência que combina estética, movimento e desenvolvimento de soluções digitais.</p></div></aside></div></div><div class="scroll-indicator">SCROLL TO EXPLORE</div></section>
 <section class="intro" id="conceito"><div class="big-word" aria-hidden="true">E-METRA</div><div class="wrap inner"><div><span class="eyebrow">01 / Nossa essência</span><h2 class="reveal">Tecnologia para<br><span style="color:#7ea8df">ir além.</span></h2><p class="reveal">A gente entende o desafio, planeja a experiência e desenvolve a solução certa. Seu investimento em tecnologia precisa ter uma razão de existir e um caminho claro de evolução.</p><span class="tag">IDEIAS → ESTRATÉGIA → CÓDIGO → EVOLUÇÃO</span></div><div class="brand-morph" id="brandMorph"><div class="frags" id="frags"></div><img class="full" id="fullLogo" src="assets/e-metra-horizontal.png" alt="E-METRA"></div></div></section>
@@ -126,21 +144,29 @@
       </div>
     </div>
     <div class="case-grid">
-      <article class="case-card reveal" style="--case-accent:#72a8f6">
-        <div class="case-preview case-auto" role="img" aria-label="Representação ilustrativa de painel de gestão de veículos">
-          <span class="case-preview-label">01 / MOBILIDADE</span>
-          <div class="case-window">
-            <div class="case-win-top"><span class="case-dots"><i></i><i></i><i></i></span><strong>EM / AUTO</strong><small>PAINEL DE GESTÃO</small></div>
-            <div class="case-auto-layout">
-              <div class="case-side-nav"><b>▦</b><span>▰</span><span>▤</span><span>◫</span><span>☷</span></div>
-              <div class="case-auto-body"><div class="case-ui-top"><strong>Visão geral</strong><span>Estoque • Vendas • Financeiro</span></div>
-                <div class="case-metric-row"><div><small>VEÍCULOS</small><b>Estoque</b><i></i></div><div><small>OPERAÇÃO</small><b>Vistorias</b><i></i></div><div><small>GESTÃO</small><b>Resultados</b><i></i></div></div>
-                <div class="case-vehicle-list"><span><i></i><b>Veículos cadastrados</b><em>Gestão</em></span><span><i></i><b>Acompanhamento de vendas</b><em>Controle</em></span></div>
+      <article class="case-card reveal" style="--case-accent:#96cec1">
+        <div class="case-preview case-law" role="img" aria-label="Prévia ilustrativa do painel do Escritório 360 OS, sem dados reais">
+          <span class="case-preview-label">01 / ADVOCACIA & GESTÃO</span>
+          <div class="case-window case-law-window">
+            <div class="case-win-top"><span class="case-dots"><i></i><i></i><i></i></span><strong>ESCRITÓRIO 360 OS</strong><small>LEGAL OPERATIONS</small></div>
+            <div class="case-law-layout">
+              <div class="case-law-nav" aria-hidden="true"><span>⚖</span><i></i><i></i><i></i><i></i></div>
+              <div class="case-law-main">
+                <div class="case-law-head"><div><small>PAINEL ESTRATÉGICO</small><strong>Visão geral do escritório</strong></div><span>VISÃO 360°</span></div>
+                <div class="case-law-metrics">
+                  <div><small>CARTEIRA</small><b>Clientes</b><i></i></div>
+                  <div><small>OPERAÇÃO</small><b>Demandas</b><i></i></div>
+                  <div><small>GESTÃO</small><b>Controladoria</b><i></i></div>
+                </div>
+                <div class="case-law-bottom">
+                  <div class="case-law-tasks"><strong>Fluxo jurídico</strong><span>◦ Triagem e acompanhamento</span><span>◦ Contratos e propostas</span></div>
+                  <div class="case-law-chart"><small>PLANEJAMENTO</small><div><i></i><i></i><i></i><i></i><i></i></div></div>
+                </div>
               </div>
             </div>
           </div>
         </div>
-        <div class="case-content"><div class="case-kicker"><span>SOFTWARE DE GESTÃO</span><span>01 / 06</span></div><h3>E-Metra Auto</h3><p>Uma operação automotiva mais organizada: estoque, avaliações, vistorias, compras, vendas e financeiro em uma única plataforma.</p><div class="case-tags"><span>Automotivo</span><span>Gestão integrada</span><span>Web app</span></div></div>
+        <div class="case-content"><div class="case-kicker"><span>PROTÓTIPO DE SOFTWARE JURÍDICO</span><span>01 / 06</span></div><h3>Escritório 360 OS</h3><p>Conceito de escritório virtual de advocacia que reúne clientes, demandas jurídicas, contratos, controladoria, gestão financeira e relacionamento em um só ambiente.</p><div class="case-tags"><span>Advocacia</span><span>Gestão jurídica</span><span>Escritório virtual</span></div></div>
       </article>
       <article class="case-card reveal" style="--case-accent:#a99aff">
         <div class="case-preview case-dunamis" role="img" aria-label="Representação ilustrativa da plataforma de eventos Dunamis Empresarial">
