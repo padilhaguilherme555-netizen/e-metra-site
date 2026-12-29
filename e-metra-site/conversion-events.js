@@ -33,7 +33,7 @@
   const form=$('#formulario'), fields=$$('[data-step]'), labels=$$('[data-step-label]'), next=$('#nextStep'), prev=$('#prevStep'), status=$('#formStatus');
   let step=0;
   const phone=form.elements.telefone;
-  $$("[data-solution]").forEach(link=>link.addEventListener("click",()=>{ form.elements.tipo.value=link.dataset.solution; }));
+
   phone.addEventListener('input',()=>phone.setCustomValidity(''));
   function renderStep(focus=false) {
     fields.forEach((f,i)=>{f.hidden=i!==step;f.disabled=i!==step;});
@@ -54,7 +54,7 @@
     if(!form.reportValidity())return;
     if(step<fields.length-1){step++;emit('form_step','contato',{step:step+1});renderStep(true);return;}
     // Previous steps are disabled for native validation. Read their values explicitly.
-    const names=[['Nome','nome'],['Empresa','empresa'],['Cargo','cargo'],['WhatsApp','telefone'],['Segmento','segmento'],['Solução','tipo'],['Necessidade','mensagem'],['Investimento','investimento'],['Prazo','prazo']];
+    const names=[['Nome','nome'],['Empresa','empresa'],['Cargo','cargo'],['WhatsApp','telefone'],['Segmento','segmento'],['Solução','tipo'],['Ideia em poucas palavras','resumo'],['Detalhes','mensagem'],['Investimento','investimento'],['Prazo','prazo']];
     const info=names.map(([label,n])=>[label,form.elements[n].value.trim()]).filter(([,v])=>v);
     const query=new URLSearchParams(location.search);
     const source=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].map(k=>[k,query.get(k)]).filter(([,v])=>v).map(([k,v])=>k+': '+v.slice(0,120).replace(/[\r\n]/g,' '));
@@ -66,6 +66,17 @@
     status.textContent='Mensagem preparada. Confirme o envio no WhatsApp. Se a janela não abriu, ';
     const fallback=document.createElement('a');fallback.href=link;fallback.target='_blank';fallback.rel='noopener noreferrer';fallback.textContent='abra a mensagem aqui';status.append(fallback,'.');
   });
+  const briefForm=$('#productBriefForm'), briefInput=$('#produtoResumo');
+  briefForm.addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!briefForm.reportValidity())return;
+    form.elements.tipo.value='Criação de produto digital / MVP';
+    form.elements.resumo.value=briefInput.value.trim();
+    step=0;renderStep();
+    emit('contact_cta','produtos');
+    location.hash='contato';
+  });
+  $('#productBriefSubmit').disabled=false;
   next.disabled=false;
   renderStep();
 })();
