@@ -98,3 +98,32 @@ footer{padding:34px 0 25px!important}
 @media(max-width:680px){:root{--header-h:66px}html{scroll-padding-top:70px}header{height:66px!important;min-height:66px!important;padding:0 19px!important}.brand span{font-size:16px!important}.brand img{width:32px;height:32px}.menu-btn{min-width:44px;min-height:44px;display:grid;place-items:center}.header-social{display:none!important}nav{top:66px!important;gap:8px!important;padding:16px 20px 24px!important;border-bottom:1px solid #426080}nav a{min-height:43px;display:flex;align-items:center;font-size:14px}.hero{min-height:0!important;padding:100px 0 45px!important}.hero-copy h1{font-size:clamp(35px,10vw,48px)!important}.hero-copy p{font-size:14px!important}.hero-copy .hero-cta-row{display:grid;grid-template-columns:1fr;gap:10px!important}.hero-cta-row .btn{justify-content:center;min-height:48px}.hero-points span{font-size:8px;padding:7px}.hero-showcase{display:block!important;min-height:0!important}.hero-mark-space{height:180px!important;min-height:180px!important;border-radius:16px}.hero-em{max-height:143px;width:min(60%,220px)}.hero-showcase-footer{padding:18px 4px 0!important}.hero-showcase-footer strong{font-size:21px!important;margin:6px 0!important}.hero-showcase-footer p{display:none}.services,.work,.contact{padding:67px 0!important}.services-top{display:block}.services .section-head,.case-intro .section-head{font-size:clamp(34px,9vw,45px)}.services-top .muted{max-width:100%;font-size:13px}.service-grid{grid-template-columns:1fr 1fr!important;gap:9px}.service{min-height:185px!important;padding:19px 14px!important}.service h3{font-size:17px;margin:39px 0 10px}.service p{font-size:11px}.service .symbol{right:17px;top:15px;font-size:20px}.service-footer{display:block;font-size:12px}.service-footer a{display:inline-block;margin-top:7px}.case-intro{display:block}.case-intro-side{margin-top:17px}.case-grid{grid-template-columns:1fr!important;gap:11px!important;margin-top:28px}.project-disclosure summary{padding:17px 16px;gap:12px;min-height:91px}.project-symbol{width:43px;height:43px;font-size:21px}.project-summary-text strong{font-size:21px}.case-expand{padding:0 15px 19px}.case-expand .case-preview{height:215px!important;padding:33px 12px 0}.case-expand .case-window,.case-expand .case-meme-shell,.case-expand .case-engineer-shell,.case-expand .case-connected-shell{height:184px;width:100%}.case-footer{display:block}.case-contact-link{margin-top:15px}.founder{padding:55px 0 65px!important}.founder .wrap{grid-template-columns:1fr!important}.founder-text{padding:15px 0!important}.founder-photo{height:340px!important}.founder-photo img{max-width:340px!important;right:50%!important;transform:translateX(50%)}.process-band{grid-template-columns:1fr 1fr 1fr;gap:7px}.process-band div{padding:11px 8px}.process-band strong{font-size:12px}.process-band small{font-size:9px}.contact .section-head{font-size:clamp(35px,9vw,48px)}.contact-form{grid-template-columns:1fr}.footer-top{gap:13px}.footer-bottom{margin-top:22px;padding-top:14px;gap:12px}.mobile-lead-cta{display:block;position:fixed;z-index:80;left:12px;right:12px;bottom:12px;background:#dfedff;color:#102139;padding:14px 16px;text-align:center;font:700 13px 'Space Grotesk';box-shadow:0 7px 40px #0009;border-radius:10px;border:1px solid #ffffffa9;transition:opacity .2s,transform .2s}.mobile-lead-cta.is-hidden{opacity:0;transform:translateY(110px);pointer-events:none}body{padding-bottom:61px}}
 @media(max-width:390px){.service-grid{grid-template-columns:1fr!important}.service{min-height:145px!important}.service h3{margin:25px 0 8px}.hero-copy h1{font-size:34px!important}.process-band{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-em{animation:none;transition:none;transform:none!important}.project-disclosure,.project-toggle,.case-expand{transition:none!important;animation:none!important}.scroll-enhanced .reveal:not(.in-view){opacity:1!important;transform:none!important;filter:none!important}}
+
+
+/* Final QA fixes: original decorative canvas must never reserve layout height */
+#brandCanvas,#ambientOrb{display:none!important}
+.scroll-enhanced .reveal:not(.in-view){opacity:1!important;transform:none!important;filter:none!important}
+.scroll-enhanced .reveal.in-view{animation:revealOnEntry .7s cubic-bezier(.18,.8,.25,1) both}
+@keyframes revealOnEntry{from{opacity:.15;transform:translateY(18px);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+@media(max-width:900px){
+ .hero-shell{display:flex!important;flex-direction:column-reverse!important;gap:19px!important}
+ .hero-showcase{display:block!important;min-height:0!important;width:100%}
+ .hero-mark-space{min-height:175px!important;height:175px!important}
+ .hero-showcase-footer{display:none!important}
+ .hero-em{max-height:132px;width:min(60%,270px)}
+}
+@media(max-width:680px){
+ .hero{padding-top:83px!important;padding-bottom:34px!important}
+ .hero-mark-space{height:145px!important;min-height:145px!important}
+ .hero-em{max-height:105px}
+ .hero-copy{padding:5px 0!important}
+ .hero-copy h1{margin:17px 0 13px!important}
+ .hero-points{margin-top:13px!important}
+ .hero-cta-row{margin-top:21px!important}
+ .founder-photo{height:270px!important}
+}
+@media(min-width:360px) and (max-width:390px){
+ .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .service{min-height:225px!important}
+}
+@media(prefers-reduced-motion:reduce){.scroll-enhanced .reveal.in-view{animation:none!important}}
