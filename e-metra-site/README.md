@@ -1,16 +1,14 @@
-# E-METRA — Site v7
+# E-Metra — Site institucional
 
-Versão baseada na gravação de 26,7 segundos.
+Site estático, responsivo, com HTML semântico, CSS e JavaScript sem dependências de compilação. O diretório de publicação continua sendo `e-metra-site`.
 
-- Logo inteira, centralizada na área visual da abertura, com alto contraste; fragmentação começa após scroll.
-- Marca é desenhada por uma única camada animada e se fragmenta por completo (sem silhueta permanente por baixo).
-- Seção de origem: EMET (אמת) é hebraico e significa verdade/fidelidade.
-- Versículo Provérbios 16:3 em texto de destaque.
-- Novos argumentos comerciais, diferenciais e chamadas para contato.
-- WhatsApp: +55 42 98865-6728; Instagram: @_e_metra_.
+## Desenvolvimento e validação local
 
-Abra `index.html` com os arquivos e a pasta `assets` no mesmo diretório. O formulário prepara uma mensagem no WhatsApp, sem armazenamento de dados.
+`python -m http.server 8000` no diretório do site.
 
-
-## Ajuste final de reconstrução
-O símbolo do encerramento é gerado pelos próprios fragmentos móveis; o ponto de chegada é medido pelo retângulo `#finaleEmTarget` na página. A imagem estática do alvo permanece invisível em navegadores com animação (aparece somente com preferência de movimento reduzido). O encaixe final desativa repulsão do mouse e zera os deslocamentos dos fragmentos.
+- A experiência usa capturas existentes de interfaces demonstrativas dos projetos. Não exibe dados reais de clientes nem resultados comerciais inventados.
+- A fotografia do fundador é a imagem original, encaixada dentro de uma proporção 4:5 com object-fit: contain.
+- A animação de scroll é reversível, usa IntersectionObserver e requestAnimationFrame e respeita prefers-reduced-motion.
+- O diagnóstico comercial em três etapas prepara uma mensagem para o WhatsApp oficial (+55 42 98865-6728). Nenhum dado é enviado pelo site nem persistido. O visitante confirma o envio no WhatsApp; abrir o aplicativo não é uma conversão confirmada.
+- O rastreamento Vercel Analytics existente é mantido. Eventos anônimos continuam disponíveis por `emetra:interaction`; mediante opção de medição, são enviados também ao dataLayer. Não configure IDs de anúncios fictícios. GA4, GTM, Meta e Google Ads exigem IDs reais e configuração complementar de consentimento e conversões. UTMs são incluídas na mensagem de diagnóstico, quando presentes.
+- O sitemap, a URL canônica e metadados sociais permanecem no domínio oficial.
