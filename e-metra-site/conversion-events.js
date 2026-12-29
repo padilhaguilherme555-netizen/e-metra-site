@@ -30,6 +30,7 @@
     if(href.startsWith('https://wa.me/')||href.startsWith('https://api.whatsapp.com/'))emit('whatsapp_click',section);
     else if(href==='#contato')emit('contact_cta',section);
   });
+  $('#portfolioDetails').addEventListener('toggle',e=>{if(e.target.open)emit('portfolio_open','projetos');});
   const form=$('#formulario'), fields=$$('[data-step]'), labels=$$('[data-step-label]'), next=$('#nextStep'), prev=$('#prevStep'), status=$('#formStatus');
   let step=0;
   const phone=form.elements.telefone;
