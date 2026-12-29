@@ -54,7 +54,7 @@
     if(!form.reportValidity())return;
     if(step<fields.length-1){step++;emit('form_step','contato',{step:step+1});renderStep(true);return;}
     // Previous steps are disabled for native validation. Read their values explicitly.
-    const names=[['Nome','nome'],['Empresa','empresa'],['Cargo','cargo'],['WhatsApp','telefone'],['Segmento','segmento'],['Solução','tipo'],['Ideia em poucas palavras','resumo'],['Detalhes','mensagem'],['Investimento','investimento'],['Prazo','prazo']];
+    const names=[['Nome','nome'],['Empresa','empresa'],['Cargo','cargo'],['WhatsApp','telefone'],['Segmento','segmento'],['Solução','tipo'],['Ideia em poucas palavras','resumo'],['Investimento','investimento'],['Prazo','prazo']];
     const info=names.map(([label,n])=>[label,form.elements[n].value.trim()]).filter(([,v])=>v);
     const query=new URLSearchParams(location.search);
     const source=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].map(k=>[k,query.get(k)]).filter(([,v])=>v).map(([k,v])=>k+': '+v.slice(0,120).replace(/[\r\n]/g,' '));
