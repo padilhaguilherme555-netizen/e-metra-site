@@ -35,7 +35,7 @@
     const p = motionPreference.matches || window.innerWidth<620 ? 0 : Math.min(1,Math.max(0,y/hero.offsetHeight));
     heroVisual.style.setProperty('--parallax', (-p*18)+'px');
     heroVisual.style.setProperty('--secondary', (p*15)+'px');
-    const mobileHidden = contact.getBoundingClientRect().top<innerHeight*.85 && footer.getBoundingClientRect().bottom>0;
+    const mobileHidden = y < Math.max(100, hero.offsetHeight-innerHeight*.55) || (contact.getBoundingClientRect().top<innerHeight*.85 && footer.getBoundingClientRect().bottom>0);
     mobileCta.classList.toggle('is-hidden',mobileHidden);
     mobileCta.tabIndex=mobileHidden?-1:0;
   }

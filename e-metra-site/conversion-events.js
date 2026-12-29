@@ -33,6 +33,7 @@
   const form=$('#formulario'), fields=$$('[data-step]'), labels=$$('[data-step-label]'), next=$('#nextStep'), prev=$('#prevStep'), status=$('#formStatus');
   let step=0;
   const phone=form.elements.telefone;
+  $$("[data-solution]").forEach(link=>link.addEventListener("click",()=>{ form.elements.tipo.value=link.dataset.solution; }));
   phone.addEventListener('input',()=>phone.setCustomValidity(''));
   function renderStep(focus=false) {
     fields.forEach((f,i)=>{f.hidden=i!==step;f.disabled=i!==step;});
